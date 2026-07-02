@@ -1,6 +1,8 @@
 package Structural;
-
+//Flipkart bisiness , like ecommerce
 public class Flipkart {
+    //you can use the multiple payment gateway using the list of payment here
+    //implement every payment adaptor to PAYMENT GATEWAY TO
     PaymentGateway paymentGateway;
 
 

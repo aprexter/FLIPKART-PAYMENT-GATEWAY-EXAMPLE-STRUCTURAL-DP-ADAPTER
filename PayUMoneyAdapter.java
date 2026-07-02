@@ -2,7 +2,7 @@ package Structural;
 
 import Structural.payumoney.PayUMoneyGateWay;
 import Structural.payumoney.PayUPaymentStatus;
-
+//adapter for pay u money
 public class PayUMoneyAdapter implements PaymentGateway {
     private PayUMoneyGateWay payUMoneyGateWay=new PayUMoneyGateWay();
 
