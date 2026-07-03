@@ -1,5 +1,5 @@
 package Structural.razorpay;
-
+//This is one of the payment gateway  i.e is razorpay
 public class RazorPayGateWay {
      public String payByCreditCard(String creditCard,String cvv,String expiry){
         System.out.println("payment already done by RazorPay");

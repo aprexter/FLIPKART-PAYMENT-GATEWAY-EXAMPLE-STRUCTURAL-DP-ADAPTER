@@ -6,7 +6,7 @@ import Structural.payumoney.PayUPaymentStatus;
 public class PayUMoneyAdapter implements PaymentGateway {
     private PayUMoneyGateWay payUMoneyGateWay=new PayUMoneyGateWay();
 
-
+    //from here flipkart codebase interact with the razorpay
     @Override
     public Long payViaCreditCard(String cardNum, int cvv, int expMonth, int expYear) {
         Long cardNumLong=Long.parseLong(cardNum);
@@ -19,9 +19,10 @@ public class PayUMoneyAdapter implements PaymentGateway {
 
         return Long.parseLong(answwer);
     }
-
+    //to hceck for the succes for the payment
     @Override
     public PaymentStatus getStatus(Long id) {
+
         if(payUMoneyGateWay.checkPaymentStatus(String.valueOf(id)).equals(PayUPaymentStatus.FAILURE)){
             return PaymentStatus.FAILED;
 
